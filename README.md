@@ -8,7 +8,7 @@ One sentence, in the voice of a payment-system error log, for [make.fun](https:/
 
 ## Why it works
 
-One sentence, one personification: the salary is a guest who shows up, takes one look at the rent, and walks out without a word. The code stays deadpan and plausible (`ERR_WALLET_EMPTY`, hex `0x2A`), the decline reads like a real payment failure, and the punchline lands on a bill everyone recognises. 17 words, 117 characters. The program writes the line to `/output/entry.txt`.
+One sentence, one personification: the salary is a guest who shows up, takes one look at the rent, and walks out without a word. The code stays deadpan and plausible (`ERR_WALLET_EMPTY`, hex `0x2A`), the decline reads like a real payment failure, and the punchline lands on a bill everyone recognises. 17 words, 117 characters. The program writes the line to `/output/entry.txt` and refuses to run if the line ever grows past 25 words or stops being exactly one sentence, so a future edit cannot silently break the bounty rules.
 
 ## Run it
 

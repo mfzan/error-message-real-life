@@ -51,7 +51,8 @@ def main():
         )
     if "\n" in line or "\r" in line:
         return fail("entry must be a single line")
-    # One sentence only: exactly one sentence-ending full stop, at the end.
+    # One sentence only: exactly one sentence-ending full stop, at the
+    # end -- a stray abbreviation or second sentence fails loudly.
     if line.count(".") != 1 or not line.endswith("."):
         return fail("entry must be exactly one sentence")
 
